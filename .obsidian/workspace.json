@@ -11,10 +11,13 @@
             "id": "67814e8fee93bdda",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "bases",
+              "state": {
+                "file": "Untitled.base",
+                "viewName": "Table"
+              },
+              "icon": "lucide-table",
+              "title": "Untitled"
             }
           }
         ]
@@ -177,8 +180,10 @@
       "recipe-view:Toggle recipe view": false
     }
   },
-  "active": "0ab9cdf920a1aa85",
+  "active": "67814e8fee93bdda",
   "lastOpenFiles": [
+    "recipe.md",
+    "Untitled.base",
     "Untitled 1.base",
     "Untitled 5.base",
     "something.md",
@@ -189,7 +194,6 @@
     "Untitled 4.base",
     "2025-09-02.md",
     "Untitled.canvas",
-    "Untitled.base",
     "Recipe.md",
     "Untitled 1.canvas"
   ]
